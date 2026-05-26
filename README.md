@@ -39,7 +39,7 @@ Mini projekt jest prostą stroną/notesem o nauce Gita. Zawiera pliki HTML, CSS,
 
 ## Historia pracy
 
-W repozytorium ma być co najmniej 10 commitów. W tym miejscu opisz krótko, co zostało wykonane na poszczególnych branchach.
+Próba zdobycia 10 commitow
 
 ## Link do repozytorium
 
