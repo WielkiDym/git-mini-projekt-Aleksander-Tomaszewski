@@ -13,5 +13,10 @@
     "id": 3,
     "nazwa": "Praca na branchach",
     "status": "do wykonania"
+  },
+  {
+    "id": 4,
+    "nazwa": "zakonczenie pracy",
+    "status": "do wykonania"
   }
 ]
