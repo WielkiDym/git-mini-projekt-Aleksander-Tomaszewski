@@ -4,12 +4,12 @@
 
 ## Autor
 
-Imię i nazwisko: ........................................
-Klasa / grupa: ..........................................
+Imię i nazwisko: Aleksander Tomaszewski
+Klasa / grupa: 4TP
 
 ## Cel projektu
 
-Napisz własnymi słowami, po co powstał projekt i czego uczysz się podczas pracy z Git oraz GitHub.
+proba napisania 10 commitow za pomoca gita
 
 ## Opis projektu
 
@@ -40,7 +40,10 @@ Mini projekt jest prostą stroną/notesem o nauce Gita. Zawiera pliki HTML, CSS,
 ## Historia pracy
 
 W repozytorium ma być co najmniej 10 commitów. W tym miejscu opisz krótko, co zostało wykonane na poszczególnych branchach.
+zmiana w readme
+zmiany w plikach
+zmiany na stronie html
 
 ## Link do repozytorium
 
-Wklej link do publicznego repozytorium GitHub: ........................................
+Wklej link do publicznego repozytorium GitHub:(https://github.com/WielkiDym/git-mini-projekt-Aleksander-Tomaszewski.git)
